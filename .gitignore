@@ -1,0 +1,7 @@
+.pio/
+.vscode/
+dist/
+test-assets/
+*.bin
+*.elf
+*.map
